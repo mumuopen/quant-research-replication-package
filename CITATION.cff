@@ -8,7 +8,7 @@ version: 1.0
 date-released: "2026-12-29"
 license: MIT
 type: software
-repository-code: "https://github.com/your-username/quant-research-replication-package"
+repository-code: "https://github.com/mumuopen/quant-research-replication-package"
 abstract: >-
   Public replication materials for two SSRN working papers on alpha research
   process, factor lifecycle management, and quantitative signal portfolio
