@@ -9,6 +9,13 @@ date-released: "2026-12-29"
 license: MIT
 type: software
 repository-code: "https://github.com/mumuopen/quant-research-replication-package"
+identifiers:
+  - type: doi
+    value: "10.2139/ssrn.7782762"
+    description: "Factor Lifecycle Management for Small Alpha Libraries"
+  - type: doi
+    value: "10.2139/ssrn.7765758"
+    description: "Survival Patterns in Crowdsourced Alpha Research"
 abstract: >-
   Public replication materials for two SSRN working papers on alpha research
   process, factor lifecycle management, and quantitative signal portfolio
