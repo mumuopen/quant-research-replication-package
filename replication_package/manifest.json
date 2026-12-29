@@ -1,0 +1,45 @@
+{
+  "package_version": "1.0",
+  "generated_at": "2026-12-29",
+  "public_model": "public_github_plus_request_only_raw_data",
+  "papers": [
+    {
+      "title": "Survival Patterns in Crowdsourced Alpha Research: Evidence from 64 Submissions Across 12 Signal Families",
+      "doi": "10.2139/ssrn.7765758"
+    },
+    {
+      "title": "Factor Lifecycle Management for Small Alpha Libraries: Crowding Drift, Regime Dependence, and a Lightweight Maintenance Protocol",
+      "doi": "10.2139/ssrn.7782762"
+    }
+  ],
+  "public_contents": [
+    "research_process_demo/run_demo.py",
+    "research_process_demo/test_demo.py",
+    "research_process_demo/README.md",
+    "research_process_demo/outputs/alpha_panel.csv",
+    "research_process_demo/outputs/correlation_matrix.csv",
+    "research_process_demo/outputs/redundancy_report.md",
+    "research_process_demo/outputs/summary.json",
+    "replication_package/README.md",
+    "replication_package/ACCESS_POLICY.md",
+    "replication_package/DATA_REQUEST_TEMPLATE.md",
+    "replication_package/manifest.json"
+  ],
+  "request_only_contents": [
+    "51x51 daily-PnL correlation matrix",
+    "1275-pair correlation table",
+    "family-yearly Sharpe panel",
+    "unrounded redundancy readings",
+    "75-row master submission panel"
+  ],
+  "excluded_contents": [
+    "account information",
+    "API keys, tokens, or session data",
+    "proprietary alpha expressions",
+    "material prohibited by platform terms"
+  ],
+  "access_policy": "replication_package/ACCESS_POLICY.md",
+  "data_request_template": "replication_package/DATA_REQUEST_TEMPLATE.md",
+  "synthetic_demo": "research_process_demo/README.md",
+  "github_publication_note": "This repository already places research_process_demo/ at the repository root; relative links are preserved."
+}

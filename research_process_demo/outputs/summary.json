@@ -1,0 +1,92 @@
+{
+  "seed": 20261229,
+  "days": 500,
+  "signal_count": 20,
+  "correlation_summary": {
+    "mean_pairwise": 0.10495086908908757,
+    "within_family": 0.6371877639449247,
+    "cross_family": 0.005156451303618106,
+    "negative_pairs": 64,
+    "pairs_below_0_10": 160,
+    "total_pairs": 190
+  },
+  "effective_breadth": {
+    "equal_volatility_approximation": 6.679878324417493,
+    "realized_equal_weight": 6.64175240966917
+  },
+  "reference_line": 0.7,
+  "flagged_above_reference_line": [
+    {
+      "name": "F2_overnight_intraday_M2",
+      "family": "F2_overnight_intraday",
+      "current_redundancy": 0.708379058762443
+    },
+    {
+      "name": "F2_overnight_intraday_M3",
+      "family": "F2_overnight_intraday",
+      "current_redundancy": 0.708379058762443
+    }
+  ],
+  "highest_pairs": [
+    {
+      "signal_a": "F2_overnight_intraday_M2",
+      "signal_b": "F2_overnight_intraday_M3",
+      "same_family": true,
+      "correlation": 0.708379058762443
+    },
+    {
+      "signal_a": "F2_overnight_intraday_M1",
+      "signal_b": "F2_overnight_intraday_M3",
+      "same_family": true,
+      "correlation": 0.6937300892444421
+    },
+    {
+      "signal_a": "F2_overnight_intraday_M3",
+      "signal_b": "F2_overnight_intraday_M4",
+      "same_family": true,
+      "correlation": 0.679992658747455
+    },
+    {
+      "signal_a": "F2_overnight_intraday_M1",
+      "signal_b": "F2_overnight_intraday_M2",
+      "same_family": true,
+      "correlation": 0.6766496326459202
+    },
+    {
+      "signal_a": "F1_price_reversal_M2",
+      "signal_b": "F1_price_reversal_M4",
+      "same_family": true,
+      "correlation": 0.6740759519530727
+    },
+    {
+      "signal_a": "F2_overnight_intraday_M2",
+      "signal_b": "F2_overnight_intraday_M4",
+      "same_family": true,
+      "correlation": 0.6661351862214647
+    },
+    {
+      "signal_a": "F4_liquidity_M2",
+      "signal_b": "F4_liquidity_M4",
+      "same_family": true,
+      "correlation": 0.6647292968569685
+    },
+    {
+      "signal_a": "F1_price_reversal_M2",
+      "signal_b": "F1_price_reversal_M3",
+      "same_family": true,
+      "correlation": 0.6623455923783034
+    },
+    {
+      "signal_a": "F1_price_reversal_M1",
+      "signal_b": "F1_price_reversal_M4",
+      "same_family": true,
+      "correlation": 0.6579220445590479
+    },
+    {
+      "signal_a": "F1_price_reversal_M1",
+      "signal_b": "F1_price_reversal_M3",
+      "same_family": true,
+      "correlation": 0.6537826696602436
+    }
+  ]
+}
