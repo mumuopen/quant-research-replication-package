@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zhu Feng — Independent Quantitative Researcher</title>
+  <!-- cover:variant=title, reason=Professional portfolio for an independent quantitative researcher -->
+  <!-- visual:images=0, art=none, icons=none, motion=none, reason=Academic and technical portfolio, keep clean and text-first -->
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { min-height: 100%; }
+    body {
+      position: relative;
+      font-family: -apple-system, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: #1F2329;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 24px;
+      background: linear-gradient(160deg, #F9FAFC 0%, #FFFFFF 45%, #E3EEFF 100%);
+      min-height: 100%;
+    }
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 45% 35% at 12% 8%, rgba(255,255,255,0.55) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 30% at 88% 90%, rgba(255,255,255,0.45) 0%, transparent 55%);
+    }
+    body > * { position: relative; z-index: 1; }
+
+    /* ===== Hero ===== */
+    .title {
+      position: relative;
+      overflow: hidden;
+      padding: 60px 40px;
+      text-align: center;
+      background: linear-gradient(135deg, #3C67FF 0%, #4E8CFF 50%, #13C2C2 100%);
+      color: #ffffff;
+      border-radius: 18px;
+      margin-bottom: 28px;
+      box-shadow: 0 8px 30px rgba(44, 82, 130, 0.18);
+    }
+    .title::before {
+      content: '';
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 70% 55% at 18% 82%, rgba(255,255,255,0.12) 0%, transparent 60%),
+        radial-gradient(ellipse 55% 40% at 82% 18%, rgba(255,255,255,0.08) 0%, transparent 55%);
+      pointer-events: none;
+    }
+    .title > *:not([data-decor="true"]) { position: relative; z-index: 1; }
+    .title .eyebrow {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.85);
+      margin-bottom: 10px;
+    }
+    .title h1 {
+      font-size: 34px;
+      font-weight: 800;
+      margin: 0 0 14px 0;
+      letter-spacing: 0.5px;
+      color: #ffffff;
+    }
+    .title .accent-line {
+      width: 56px; height: 3px; background: rgba(255,255,255,0.9);
+      margin: 0 auto 18px; border-radius: 2px;
+    }
+    .title p {
+      font-size: 16px;
+      color: rgba(255,255,255,0.9);
+      margin: 0 auto 18px auto;
+      max-width: 640px;
+      line-height: 1.7;
+    }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+    .badge-row .status-pill {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.35);
+      font-size: 12px;
+      font-weight: 600;
+      color: #ffffff;
+      letter-spacing: 0.3px;
+    }
+
+    /* ===== Section headings ===== */
+    h1.heading {
+      font-size: 26px;
+      color: #3C67FF;
+      margin: 40px 0 16px 0;
+      font-weight: 800;
+      border-left: 4px solid #13C2C2;
+      padding-left: 16px;
+    }
+    h2.heading {
+      font-size: 20px;
+      color: #3C67FF;
+      margin: 28px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #DCE6FF;
+      font-weight: 700;
+    }
+
+    /* ===== Paragraphs and lists ===== */
+    .paragraph {
+      font-size: 15px;
+      color: #1F2329;
+      line-height: 1.85;
+      margin: 0 0 16px 0;
+    }
+    .list {
+      margin: 0 0 16px 0;
+      padding-left: 24px;
+      font-size: 15px;
+      color: #1F2329;
+      line-height: 1.8;
+    }
+    .list li { margin-bottom: 8px; }
+    .list li::marker { color: #13C2C2; }
+
+    /* ===== Cards ===== */
+    .card-grid { display: flex; flex-wrap: wrap; gap: 16px; margin: 0 0 16px 0; }
+    .card-grid[data-cols="2"] .card { flex: 1 1 calc((100% - 24px) / 2); min-width: 0; }
+    .card-grid[data-cols="3"] .card { flex: 1 1 calc((100% - 40px) / 3); min-width: 0; }
+    .card {
+      flex: 1;
+      background: #ffffff;
+      padding: 22px;
+      border-radius: 14px;
+      box-shadow: 0 2px 14px rgba(20, 40, 80, 0.06);
+      border-top: 3px solid #13C2C2;
+    }
+    .card h3 {
+      font-size: 17px;
+      color: #3C67FF;
+      margin: 0 0 8px 0;
+      font-weight: 700;
+    }
+    .card p {
+      font-size: 14px;
+      color: #5C6273;
+      margin: 0;
+      line-height: 1.7;
+    }
+    .card p strong { color: #1F2329; }
+
+    /* ===== Stats ===== */
+    .stat-grid { display: flex; flex-wrap: wrap; gap: 16px; margin: 0 0 24px 0; }
+    .stat-grid[data-cols="4"] .stat { flex: 1 1 calc((100% - 48px) / 4); min-width: 0; }
+    .stat {
+      text-align: center;
+      padding: 24px 12px;
+      background: #ffffff;
+      border-radius: 14px;
+      box-shadow: 0 2px 14px rgba(20, 40, 80, 0.06);
+      border-top: 3px solid #13C2C2;
+    }
+    .stat .num {
+      font-size: 28px;
+      color: #3C67FF;
+      font-weight: 800;
+      line-height: 1.1;
+    }
+    .stat .label {
+      font-size: 12px;
+      color: #5C6273;
+      margin-top: 6px;
+      letter-spacing: 0.3px;
+    }
+
+    /* ===== Tables ===== */
+    .table-wrap {
+      background: #ffffff;
+      border-radius: 14px;
+      box-shadow: 0 2px 14px rgba(20, 40, 80, 0.06);
+      overflow: hidden;
+      margin: 0 0 16px 0;
+    }
+    .table-caption {
+      padding: 12px 16px;
+      background: linear-gradient(135deg, #DCE6FF, #D8F5F5);
+      color: #3C67FF;
+      font-size: 14px;
+      font-weight: 700;
+      text-align: center;
+      border-bottom: 1px solid #E3E6EB;
+    }
+    table.table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      table-layout: fixed;
+    }
+    table.table thead th {
+      padding: 12px 16px;
+      text-align: left;
+      background: #DCE6FF;
+      color: #3C67FF;
+      font-weight: 700;
+      border-bottom: 2px solid #E3E6EB;
+      word-break: break-word;
+    }
+    table.table tbody td {
+      padding: 12px 16px;
+      border-bottom: 1px solid #E3E6EB;
+      color: #1F2329;
+      word-break: break-word;
+    }
+    table.table tbody tr:last-child td { border-bottom: none; }
+    table.table a { color: #2B4FD4; text-decoration: none; font-weight: 600; }
+    table.table a:hover { text-decoration: underline; }
+
+    /* ===== Timeline ===== */
+    .timeline { list-style: none; padding: 0; margin: 0 0 16px 0; }
+    .timeline li {
+      position: relative;
+      padding-left: 28px;
+      padding-bottom: 18px;
+      border-left: 2px solid #D8F5F5;
+      margin-left: 6px;
+    }
+    .timeline li:last-child { border-left-color: transparent; padding-bottom: 0; }
+    .timeline li::before {
+      content: '';
+      position: absolute;
+      left: -7px; top: 5px;
+      width: 12px; height: 12px;
+      border-radius: 50%;
+      background: #13C2C2;
+      border: 2px solid #ffffff;
+      box-shadow: 0 0 0 2px #D8F5F5;
+    }
+    .timeline strong { font-size: 14px; color: #3C67FF; }
+    .timeline p {
+      font-size: 15px;
+      color: #1F2329;
+      margin: 4px 0 0 0;
+      line-height: 1.8;
+    }
+
+    /* ===== Callout ===== */
+    .callout {
+      margin: 0 0 16px 0;
+      padding: 16px 24px;
+      background: #EAF2FF;
+      border-left: 4px solid #13C2C2;
+      border-radius: 10px;
+    }
+    .callout p {
+      font-size: 14px;
+      color: #1F2329;
+      margin: 0;
+      line-height: 1.8;
+    }
+
+    /* ===== Code ===== */
+    .code {
+      background: #1e293b;
+      color: #e2e8f0;
+      padding: 16px 24px;
+      border-radius: 10px;
+      font-size: 14px;
+      line-height: 1.6;
+      overflow-x: auto;
+      margin: 0 0 16px 0;
+      font-family: 'Cascadia Code', 'Fira Code', 'SF Mono', Consolas, monospace;
+    }
+
+    /* ===== Divider ===== */
+    .divider { margin: 32px 0; text-align: center; user-select: none; }
+    .divider .line {
+      display: inline-block;
+      width: 36px;
+      height: 1px;
+      vertical-align: middle;
+      background: linear-gradient(to right, transparent, #D8F5F5);
+    }
+    .divider .line:last-child { background: linear-gradient(to left, transparent, #D8F5F5); }
+    .divider .diamond {
+      display: inline-block;
+      width: 8px; height: 8px;
+      margin: 0 12px;
+      vertical-align: middle;
+      transform: rotate(45deg);
+      background: #13C2C2;
+      border-radius: 1px;
+      box-shadow: 0 0 0 2px #ffffff;
+    }
+
+    /* ===== End page ===== */
+    .end_page {
+      margin-top: 32px;
+      padding: 56px 24px;
+      text-align: center;
+      background: linear-gradient(135deg, #DCE6FF 0%, #D8F5F5 100%);
+      border-radius: 18px;
+    }
+    .end_page h1 {
+      font-size: 26px;
+      color: #3C67FF;
+      margin: 0 0 16px 0;
+      font-weight: 800;
+    }
+    .end_page p {
+      font-size: 15px;
+      color: #1F2329;
+      margin: 0 0 8px 0;
+      line-height: 1.8;
+      max-width: none;
+    }
+    .end_page a { color: #2B4FD4; font-weight: 600; text-decoration: none; }
+    .end_page a:hover { text-decoration: underline; }
+
+    /* ===== Responsive ===== */
+    @media screen and (max-width: 640px) {
+      body { padding: 16px; }
+      h1 { font-size: 22px !important; }
+      h2 { font-size: 18px !important; }
+      .stat-grid, .card-grid { flex-direction: column; }
+      .stat-grid[data-cols="4"] .stat,
+      .card-grid[data-cols="3"] .card,
+      .card-grid[data-cols="2"] .card { flex: 1 1 100%; }
+    }
+
+    /* ===== Print ===== */
+    @media print {
+      body {
+        padding: 0;
+        margin: 0;
+        background: #ffffff;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      body::before { display: none; }
+      .title, .end_page { border-radius: 0; box-shadow: none; }
+      .card, .stat, .table-wrap { box-shadow: none; border: 1px solid #E3E6EB; }
+      section, div, table { break-inside: auto; }
+      h1.heading, h2.heading { break-after: avoid; }
+      .card, .stat, .callout { break-inside: avoid; }
+      .timeline li { break-inside: avoid; }
+      .stat-grid[data-cols="4"] { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+      .stat-grid[data-cols="4"] .stat { flex: none; min-width: 0; padding: 18px 8px; }
+      .stat-grid[data-cols="4"] .stat .num { font-size: 24px; }
+      .stat-grid[data-cols="4"] .stat .label { font-size: 10px; margin-top: 4px; }
+    }
+  </style>
+</head>
+<body class="mode-doc" data-palette="ink-blue">
+
+  <!-- ===== Hero ===== -->
+  <section class="title">
+    <p class="eyebrow">Independent Quantitative Researcher</p>
+    <h1>Zhu Feng</h1>
+    <div class="accent-line"></div>
+    <p>
+      I build reproducible research processes for small quantitative teams: alpha submission ledgers,
+      factor lifecycle monitoring, correlation audits, and research workflow automation.
+    </p>
+    <div class="badge-row">
+      <span class="status-pill">SSRN Preprints</span>
+      <span class="status-pill">Open Replication</span>
+      <span class="status-pill">Research Operations</span>
+      <span class="status-pill">Python / Rust / Go</span>
+    </div>
+  </section>
+
+  <!-- ===== Key facts ===== -->
+  <div class="stat-grid" data-cols="4" data-layout="row">
+    <div class="stat">
+      <div class="num">2</div>
+      <div class="label">SSRN working papers</div>
+    </div>
+    <div class="stat">
+      <div class="num">75</div>
+      <div class="label">Recorded submissions</div>
+    </div>
+    <div class="stat">
+      <div class="num">51</div>
+      <div class="label">Active signals tracked</div>
+    </div>
+    <div class="stat">
+      <div class="num">14</div>
+      <div class="label">Signal families</div>
+    </div>
+  </div>
+
+  <!-- ===== About ===== -->
+  <h1 class="heading" data-level="1">About Me</h1>
+  <p class="paragraph">
+    I am an independent quantitative researcher based in Anyang, China. My work focuses on the
+    operational side of alpha research: how small teams record submissions, monitor redundancy,
+    manage factor lifecycles, and keep research results reproducible.
+  </p>
+  <p class="paragraph">
+    I do not sell trading signals. I build the research infrastructure that makes signals auditable:
+    submission ledgers, correlation matrices, lifecycle protocols, automated tests, and reproducible
+    research packages.
+  </p>
+
+  <!-- ===== Research Focus ===== -->
+  <h2 class="heading" data-level="2">Research Focus</h2>
+  <ul class="list">
+    <li>Alpha research process design and audit</li>
+    <li>Factor lifecycle management for small signal libraries</li>
+    <li>Correlation, crowding, and redundancy diagnostics</li>
+    <li>Signal portfolio construction and effective-breadth measurement</li>
+    <li>Research workflow automation and reproducibility engineering</li>
+    <li>Quantitative data analysis with Python, Rust, Go, and Node.js</li>
+  </ul>
+
+  <!-- ===== Papers ===== -->
+  <h2 class="heading" data-level="2">SSRN Working Papers</h2>
+  <div class="table-wrap">
+    <div class="table-caption">Preprints and replication focus</div>
+    <table class="table" data-caption="SSRN working papers">
+      <colgroup>
+        <col style="width:38%">
+        <col style="width:38%">
+        <col style="width:24%">
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Paper</th>
+          <th>Focus</th>
+          <th>DOI</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <strong>Factor Lifecycle Management for Small Alpha Libraries</strong><br>
+            Crowding Drift, Regime Dependence, and a Lightweight Maintenance Protocol
+          </td>
+          <td>
+            Lifecycle protocol for a 51-signal library: admission, redundancy drift, family capacity,
+            and regime triage.
+          </td>
+          <td>
+            <a href="https://doi.org/10.2139/ssrn.7782762">10.2139/ssrn.7782762</a>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <strong>Survival Patterns in Crowdsourced Alpha Research</strong><br>
+            Evidence from 64 Submissions Across 12 Signal Families
+          </td>
+          <td>
+            Submission ledger and admission analysis across 64 submissions, 40 admitted signals, and
+            12 signal families.
+          </td>
+          <td>
+            <a href="https://doi.org/10.2139/ssrn.7765758">10.2139/ssrn.7765758</a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <aside class="callout" data-variant="warning">
+    <p>
+      <strong>Performance boundary:</strong> Both papers report in-window statistics only. The platform’s
+      out-of-sample results were still <strong>PENDING</strong> at the papers’ freeze dates, so this portfolio
+      makes no claim of live or out-of-sample profitability.
+    </p>
+  </aside>
+
+  <!-- ===== Methodology ===== -->
+  <h2 class="heading" data-level="2">Research Methodology</h2>
+  <ol class="timeline">
+    <li>
+      <strong>Define the research object</strong>
+      <p>Specify the signal family, data face, universe, delay, and the decision the research must support.</p>
+    </li>
+    <li>
+      <strong>Record every submission</strong>
+      <p>Keep a submission ledger with status, metrics, family, and the terminal check that caused any return.</p>
+    </li>
+    <li>
+      <strong>Audit redundancy before admission</strong>
+      <p>Measure correlation against the current library, not yesterday’s number, and log both admission-time and current readings.</p>
+    </li>
+    <li>
+      <strong>Track lifecycle, not just entry</strong>
+      <p>Monitor drift, family capacity, regime dependence, and effective breadth after admission.</p>
+    </li>
+    <li>
+      <strong>Package for reproduction</strong>
+      <p>Ship code, synthetic data, tests, and generated outputs so every number can be rebuilt by someone else.</p>
+    </li>
+  </ol>
+
+  <!-- ===== Selected Projects ===== -->
+  <h2 class="heading" data-level="2">Selected Research Projects</h2>
+  <div class="card-grid" data-cols="3" data-layout="row">
+    <div class="card">
+      <h3>Alpha Submission Ledger</h3>
+      <p>
+        <strong>75 submissions</strong> recorded with family, metrics, status, and terminal failure reason.
+        Supports admission-rate analysis and process auditing.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Factor Lifecycle Protocol</h3>
+      <p>
+        A lightweight maintenance protocol for a <strong>51-signal</strong> library: daily ledger,
+        weekly correlation audit, monthly regime triage, and event-driven retirement.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Open Replication Package</h3>
+      <p>
+        A public repository with synthetic-data workflow, automated tests, CI, and access policy for
+        request-only raw data.
+      </p>
+    </div>
+  </div>
+
+  <!-- ===== Reproducible Research ===== -->
+  <h2 class="heading" data-level="2">Reproducible Research</h2>
+  <p class="paragraph">
+    The public replication package demonstrates the full workflow on synthetic data. It includes a
+    deterministic signal generator, a correlation and redundancy audit, effective-breadth calculations,
+    automated tests, and a continuous-integration workflow.
+  </p>
+  <pre class="code" data-lang="bash"><code>python research_process_demo/run_demo.py
+python research_process_demo/test_demo.py</code></pre>
+  <p class="paragraph">
+    Repository:
+    <a href="https://github.com/mumuopen/quant-research-replication-package" style="color:#2B4FD4;font-weight:600;">
+      mumuopen/quant-research-replication-package
+    </a>
+  </p>
+
+  <!-- ===== Technical Capabilities ===== -->
+  <h2 class="heading" data-level="2">Technical Capabilities</h2>
+  <div class="card-grid" data-cols="2" data-layout="row">
+    <div class="card">
+      <h3>Research Engineering</h3>
+      <p>Python, Rust, Go, Node.js, API integration, data pipelines, and automation systems.</p>
+    </div>
+    <div class="card">
+      <h3>Quantitative Analysis</h3>
+      <p>Correlation analysis, redundancy audits, effective-breadth measurement, and regime diagnostics.</p>
+    </div>
+    <div class="card">
+      <h3>Reproducibility</h3>
+      <p>Version control, automated tests, CI, dependency-light code, and deterministic synthetic data.</p>
+    </div>
+    <div class="card">
+      <h3>AI-Assisted Research</h3>
+      <p>AI agents and LLM-supported research workflows for literature scanning, code review, and documentation.</p>
+    </div>
+  </div>
+
+  <!-- ===== Collaboration ===== -->
+  <h2 class="heading" data-level="2">Collaboration</h2>
+  <p class="paragraph">
+    I work with overseas quant teams as an independent research contributor. Typical engagements are
+    contract-based or project-based, with clearly scoped deliverables and no claim of investment performance.
+  </p>
+  <div class="card-grid" data-cols="3" data-layout="row">
+    <div class="card">
+      <h3>Research Process Audit</h3>
+      <p>Review submission, admission, and lifecycle workflows for small alpha libraries.</p>
+    </div>
+    <div class="card">
+      <h3>Correlation & Redundancy Analysis</h3>
+      <p>Build correlation matrices, drift reports, and retirement candidate lists.</p>
+    </div>
+    <div class="card">
+      <h3>Workflow Automation</h3>
+      <p>Automate ledgers, monitoring, testing, and reporting for research teams.</p>
+    </div>
+  </div>
+
+  <div class="divider">
+    <span class="line"></span>
+    <span class="diamond"></span>
+    <span class="line"></span>
+  </div>
+
+  <!-- ===== End / Contact ===== -->
+  <section class="title end_page">
+    <h1>Let’s build research you can audit</h1>
+    <p>
+      If your team needs a reproducible alpha research process, a factor lifecycle audit, or research
+      workflow automation, I’m open to contract and project collaboration.
+    </p>
+    <p>
+      ORCID:
+      <a href="https://orcid.org/0009-0006-6805-2781">0009-0006-6805-2781</a>
+    </p>
+    <p>
+      GitHub:
+      <a href="https://github.com/mumuopen/quant-research-replication-package">quant-research-replication-package</a>
+    </p>
+  </section>
+
+</body>
+</html>

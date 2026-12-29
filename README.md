@@ -48,6 +48,7 @@ The demo uses synthetic data only. Every run is deterministic and produces the s
 
 | Path | Purpose |
 |---|---|
+| `index.html` | English portfolio page |
 | `papers/` | PDFs of the two SSRN working papers |
 | `replication_package/` | Access policy, manifest, and request-only data notes |
 | `research_process_demo/` | Synthetic alpha library demo, tests, and outputs |
