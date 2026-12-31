@@ -4,13 +4,16 @@
 
 **Public model confirmed:** public GitHub repository plus request-only raw platform data.
 
-This package contains the public replication materials for the two SSRN working papers:
+This package contains the public replication materials for the three SSRN working papers:
 
 1. **Survival Patterns in Crowdsourced Alpha Research: Evidence from 64 Submissions Across 12 Signal Families**
    - DOI: `10.2139/ssrn.7765758`
 
 2. **Factor Lifecycle Management for Small Alpha Libraries: Crowding Drift, Regime Dependence, and a Lightweight Maintenance Protocol**
    - DOI: `10.2139/ssrn.7782762`
+
+3. **When Take-Profit Changes the Question: Payoff-Aware Evaluation in a Forward-scored Memecoin Competition**
+   - DOI: `10.2139/ssrn.7838880`
 
 ## What is public
 

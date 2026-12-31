@@ -4,7 +4,7 @@ Thanks for your interest in improving this repository.
 
 ## Project scope
 
-This repository is a **public replication package** for two SSRN working papers on alpha research process and factor lifecycle management. It is deliberately narrow:
+This repository is a **public replication package** for three SSRN working papers on alpha research process, factor lifecycle management, and payoff-aware evaluation. It is deliberately narrow:
 
 - It publishes code, synthetic data, tests, and generated outputs.
 - It does **not** publish raw platform data or proprietary alpha expressions.

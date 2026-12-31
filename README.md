@@ -7,7 +7,7 @@
 
 **Live portfolio:** <https://quant.moonstack.org/>
 
-Public replication materials for two SSRN working papers by **Zhu Feng**.
+Public replication materials for three SSRN working papers by **Zhu Feng**.
 
 ## Papers
 
@@ -17,9 +17,12 @@ Public replication materials for two SSRN working papers by **Zhu Feng**.
 2. **Survival Patterns in Crowdsourced Alpha Research: Evidence from 64 Submissions Across 12 Signal Families**
    - DOI: [`10.2139/ssrn.7765758`](https://doi.org/10.2139/ssrn.7765758)
 
+3. **When Take-Profit Changes the Question: Payoff-Aware Evaluation in a Forward-scored Memecoin Competition**
+   - DOI: [`10.2139/ssrn.7838880`](https://doi.org/10.2139/ssrn.7838880)
+
 ## What this repository is
 
-- A public replication package for the methodological and process parts of the two papers.
+- A public replication package for the methodological and process parts of the papers.
 - A reproducible synthetic-data demonstration of:
   - signal-library generation,
   - correlation and redundancy auditing,
@@ -51,7 +54,7 @@ The demo uses synthetic data only. Every run is deterministic and produces the s
 | Path | Purpose |
 |---|---|
 | `index.html` | English portfolio page |
-| `papers/` | PDFs of the two SSRN working papers |
+| `papers/` | PDFs of the SSRN working papers |
 | `replication_package/` | Access policy, manifest, and request-only data notes |
 | `research_process_demo/` | Synthetic alpha library demo, tests, and outputs |
 | `.github/workflows/ci.yml` | Continuous integration workflow |
